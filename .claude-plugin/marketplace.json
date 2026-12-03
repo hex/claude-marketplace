@@ -84,6 +84,15 @@
         "source": "url",
         "url": "https://github.com/hex/workhorses.git"
       }
+    },
+    {
+      "name": "claude-bloodhounds",
+      "description": "Scans your Mac with read-only commands: macOS patch state, security settings, sharing services, open ports, apps and Homebrew packages. Checks the results against the CISA KEV catalog, FIRST EPSS scores and Cloudflare Radar's Zero Wire briefings, checks the formulae a briefing names against OSV's version ranges, and compares the results with the last scan. When something is new, Claude gets a note at session start, explains what changed, and upgrades only the Homebrew formulae you approve.",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/hex/claude-bloodhounds.git",
+        "ref": "release"
+      }
     }
   ]
 }
